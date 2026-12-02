@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=170&section=header&text=Umashankar%20Kumar&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Problem%20Solver%20%7C%20Builder&descAlignY=60&descSize=17" width="100%" alt="Profile banner" />
-
-<img src="https://github.com/Umashankar12345.png" width="150" height="150" alt="Umashankar Kumar" />
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Web+Apps;React+%7C+Node.js+%7C+MongoDB;Exploring+Generative+AI+%26+RAG;Turning+Ideas+Into+Real+Products)
+<img src="dark_mode.svg" width="900" alt="Umashankar Kumar - developer terminal profile card" />
 
 <a href="https://www.linkedin.com/in/umashankar-kumar-134a88269/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/Umashankar9572/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
@@ -14,55 +10,6 @@
 <img src="https://komarev.com/ghpvc/?username=Umashankar12345&color=58A6FF&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/Umashankar12345?style=flat-square&color=58A6FF&label=FOLLOWERS" alt="Followers" />
 <img src="https://img.shields.io/badge/Open%20to%20Opportunities-Yes-2ea44f?style=flat-square" alt="Open to opportunities" />
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```javascript
-const umashankar = {
-  name: "Umashankar Kumar",
-  education: "B.Tech, Computer Science & Engineering",
-  university: "Lovely Professional University",
-  role: "Full-Stack Developer",
-  technologies: ["JavaScript", "React", "Node.js", "Express", "MongoDB"],
-  exploring: ["Generative AI", "RAG", "Python", "Kotlin / Android"],
-  interests: ["Building products", "Problem solving", "DSA"],
-  motto: "Learn continuously. Build consistently. Improve every day."
-};
-```
-
-- 🔭 Building full-stack applications and AI-powered tools
-- 🌱 Growing in backend engineering, Generative AI and Android development
-- 💡 Creating practical software that solves real-world problems
-- 💬 Happy to talk about React, Node.js, REST APIs, MongoDB and project development
-- 📫 Reach me at **umashankarkumar9572@gmail.com**
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,php,html,css" alt="Languages" />
-
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite" alt="Frontend" />
-
-**Backend & Databases**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,mongodb,mysql,postgres" alt="Backend and databases" />
-
-**Mobile**<br/>
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio" alt="Mobile" />
-
-**Tools & Platforms**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel" alt="Tools" />
-
-**AI / Developer Technologies**<br/>
-Generative AI · RAG · FAISS · REST APIs · JWT · Socket.IO
 
 </div>
 
