@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="dark_mode.svg" width="900" alt="Umashankar Kumar - developer terminal profile card" />
-
 <a href="https://www.linkedin.com/in/umashankar-kumar-134a88269/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/Umashankar9572/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
 <a href="mailto:umashankarkumar9572@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -12,6 +10,48 @@
 <img src="https://img.shields.io/badge/Open%20to%20Opportunities-Yes-2ea44f?style=flat-square" alt="Open to opportunities" />
 
 </div>
+
+```text
+$ whoami
+Umashankar Kumar  //  Full-Stack Developer
+
+$ cat about.txt
+  education  B.Tech CSE, Lovely Professional University
+  role       Full-Stack Developer
+  focus      Full-stack web apps and AI-powered tools
+  exploring  Generative AI, RAG, Python, Kotlin / Android
+  practice   DSA and problem solving on LeetCode
+  status     Open to opportunities
+
+$ cat skills.json
+  languages  JavaScript, TypeScript, Java, Python, PHP, HTML, CSS
+  frontend   React, Tailwind CSS, Bootstrap, Vite
+  backend    Node.js, Express, Laravel, REST APIs, JWT, Socket.IO
+  database   MongoDB, MySQL, PostgreSQL
+  tools      Git, GitHub, VS Code, Postman, Docker, Vercel
+  ai         Generative AI, RAG, FAISS
+
+$ ls -l projects/
+  [LIVE]  Portfolio                   Personal portfolio website
+  [LIVE]  Doctor Appointment 2.0      JavaScript, Node.js, Express, MongoDB
+  [LIVE]  Smart Road Trip             JavaScript, Google Maps API
+  [LIVE]  Voice AI Task Manager       JavaScript, AI API
+  [LIVE]  Farmer Support              JavaScript, HTML/CSS
+  [LIVE]  Exercise Progress Tracker   JavaScript, Node.js, dynamic charts
+  [LIVE]  Learning Path System        JavaScript, Node.js
+  [REPO]  AI Sales Voice Agent        AI voice agent
+  [WIP ]  LiveMovie                   JavaScript, Node.js
+  [WIP ]  Student Management          JavaScript, Node.js
+
+$ ./contact.sh
+  email      umashankarkumar9572@gmail.com
+  linkedin   linkedin.com/in/umashankar-kumar-134a88269
+  leetcode   leetcode.com/u/Umashankar9572
+  github     github.com/Umashankar12345
+  portfolio  myportfoloi-two.vercel.app
+
+$ _
+```
 
 ---
 
@@ -32,16 +72,26 @@
 
 ---
 
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,py,js,ts,php,html,css,react,tailwind,bootstrap,vite,nodejs,express,laravel,mongodb,mysql,postgres,kotlin,git,github,vscode,postman,docker,vercel&perline=12" alt="Tech stack" />
+
+</div>
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Umashankar12345&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Umashankar12345&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=Umashankar12345&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Umashankar12345&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+<img src="https://raw.githubusercontent.com/Umashankar12345/Umashankar12345/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="49%" alt="Profile details" />
+<img src="https://raw.githubusercontent.com/Umashankar12345/Umashankar12345/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
+<img src="https://raw.githubusercontent.com/Umashankar12345/Umashankar12345/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most committed languages" />
+<img src="https://raw.githubusercontent.com/Umashankar12345/Umashankar12345/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos per language" />
 
 </div>
 
@@ -55,18 +105,10 @@
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Umashankar%20Kumar-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umashankar-kumar-134a88269/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Umashankar9572-FFA116?style=flat-square&logo=LeetCode&logoColor=black)](https://leetcode.com/u/Umashankar9572/)
-[![Email](https://img.shields.io/badge/Email-umashankarkumar9572%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:umashankarkumar9572@gmail.com)
 
 *"Code is how I solve problems and build things that matter."*
 
 ⭐ If you find my projects useful, consider giving them a star!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=110&section=footer" width="100%" alt="Footer" />
 
 </div>
